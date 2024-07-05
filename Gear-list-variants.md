@@ -74,4 +74,4 @@ For users:
 
 ### Variant 3
 
-Mixed between [Variant 1] and [Variant 2]
+Mixed between [Variant 1](#variant-1) and [Variant 2](#variant-2)
