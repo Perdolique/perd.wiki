@@ -72,7 +72,7 @@ For users:
 * We need to support factory modifications (e.g.: extra options).
 * We need to support custom gear modifications (e.g.: custom weight).
 
-### Variant 3
+### Variant 3 (TBD)
 
 Mixed between [Variant 1](#variant-1) and [Variant 2](#variant-2)
 
