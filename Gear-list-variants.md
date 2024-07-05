@@ -26,7 +26,7 @@ For users:
 
 #### Pros
 
-* Independent lists per user.
+* Independent gears in gears list per user.
 * No need to manage global lists, every user can add any crap and only the user will see that.
 
 #### Cons
@@ -75,3 +75,15 @@ For users:
 ### Variant 3
 
 Mixed between [Variant 1](#variant-1) and [Variant 2](#variant-2)
+
+* Global list with predefined items.
+* Local list of items at the same time.
+* Users can add predefined gears in their lists and add custom items as well.
+
+#### Pros
+
+* Gear moderation is not necessary. "Approve" can be set later by a moderator.
+
+#### Cons
+
+* A question "How to **approve** gear and make it available for everyone?".
