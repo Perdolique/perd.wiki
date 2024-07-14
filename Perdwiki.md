@@ -1,1 +1,1 @@
-* [Gear list variants](https://github.com/Perdolique/perd/wiki/Gear-list-variants)
+* [Equipment list variants](https://github.com/Perdolique/perd/wiki/Equipment-list-variants)
