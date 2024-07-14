@@ -31,7 +31,7 @@ For users:
 
 #### Cons
 
-* Database will grow significantly because of gear duplicates (potentially).
+* Database will grow significantly because of equipment duplicates (potentially).
 * Bad UX. Each user should do the work that someone has already done.
 
 ### Variant 2
