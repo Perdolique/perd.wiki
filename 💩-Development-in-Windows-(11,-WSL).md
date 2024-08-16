@@ -1,4 +1,5 @@
 # Troubles
+
 ## Connection to port 3000 doesn't work
 
 It looks like `winnat` automatically excludes 100 new ports at every new WSL start. When port 3000 is in this range, it becomes unavailable from WSL.
@@ -34,3 +35,8 @@ It can potentially prevent blocking port 3000 (haven't tested):
 ```cmd
 netsh int ipv4 set dynamicportrange proto=tcp startport=10000 numberofports=3000
 ```
+
+### Context
+
+* https://www.reddit.com/r/bashonubuntuonwindows/comments/ouhb95/any_thoughts_why_port_3000_is_not_forwarding_but/
+* https://superuser.com/questions/1579346/many-excludedportranges-how-to-delete-hyper-v-is-disabled
