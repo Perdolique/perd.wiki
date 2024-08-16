@@ -38,5 +38,5 @@ netsh int ipv4 set dynamicportrange proto=tcp startport=10000 numberofports=3000
 
 ### Context
 
-* https://www.reddit.com/r/bashonubuntuonwindows/comments/ouhb95/any_thoughts_why_port_3000_is_not_forwarding_but/
-* https://superuser.com/questions/1579346/many-excludedportranges-how-to-delete-hyper-v-is-disabled
+* [reddit.com/any_thoughts_why_port_3000_is_not_forwarding_but](https://www.reddit.com/r/bashonubuntuonwindows/comments/ouhb95/any_thoughts_why_port_3000_is_not_forwarding_but/)
+* [superuser.com/many-excludedportranges-how-to-delete-hyper-v-is-disabled](https://superuser.com/questions/1579346/many-excludedportranges-how-to-delete-hyper-v-is-disabled)
