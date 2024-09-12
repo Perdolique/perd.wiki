@@ -12,7 +12,7 @@ To build a project locally and run it in preview mode before deployment (close t
 ```env
 DATABASE_URL = "postgresql://perd:perd@db.localtest.me:5432/perd"
 OAUTH_TWITCH_CLIENT_ID = "woofBark14"
-OAUTH_TWITCH_CLIENT_SECRET = 'pooqueSrenque88"
+OAUTH_TWITCH_CLIENT_SECRET = "pooqueSrenque88"
 SESSION_SECRET = "WoofBarkWoofBarkWoofBarkWoofBaofBarkWoofBarkWoofBark"
 WRANGLER_DEV = "true"
 ```
