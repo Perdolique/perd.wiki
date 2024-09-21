@@ -44,6 +44,11 @@ Examples:
 
 Schema provided by dbdiagram.io ([link](https://dbdiagram.io/d/[Perd]-Equipment-66eee06fa0828f8aa6992ab7))
 
+<details>
+<summary>
+  Equipment schema
+</summary>
+
 ```dbml
 Table equipmentTypes {
   id integer [pk]
@@ -117,3 +122,4 @@ Table attributeValues {
 Ref: attributeValues.equipmentId > equipment.id [delete: cascade, update: cascade]
 Ref: attributeValues.attributeId > attributes.id [delete: cascade, update: cascade]
 ```
+</details>
