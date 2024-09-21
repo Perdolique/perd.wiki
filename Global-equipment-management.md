@@ -49,6 +49,10 @@ Schema provided by dbdiagram.io ([link](https://dbdiagram.io/d/[Perd]-Equipment-
   Equipment schema
 </summary>
 
+<br>
+
+![Perd  Equipment](https://github.com/user-attachments/assets/49528c2d-22cf-496f-b3f9-2d12b0fb743e)
+
 ```dbml
 Table equipmentTypes {
   id integer [pk]
