@@ -2,15 +2,17 @@
 
 1. Install Docker (required for the local database)
 2. `docker compose up -d`
-3. `echo "DATABASE_URL=postgres://perd:perd@127.0.0.1:5432/perd" > .env`
-4. `npm run db:migrate`
+4. `echo "DATABASE_URL=postgresql://perd:perd@db.localtest.me:5432/perd"" >> .env`
+5. `echo "LOCAL_DATABASE=true" >> .env` 
+6. `npm run db:migrate`
 
 # Preview changes locally
 
 To build a project locally and run it in preview mode before deployment (close to the product environment) you need to create [`.dev.vars`](https://developers.cloudflare.com/workers/configuration/environment-variables/#add-environment-variables-via-wrangler) file with the following content:
 
 ```env
-DATABASE_URL = "postgresql://perd:perd@db.localtest.me:5432/perd"
+DATABASE_URL=postgresql://perd:perd@db.localtest.me:5432/perd
+LOCAL_DATABASE=true
 OAUTH_TWITCH_CLIENT_ID = "woofBark14"
 OAUTH_TWITCH_CLIENT_SECRET = "pooqueSrenque88"
 SESSION_SECRET = "WoofBarkWoofBarkWoofBarkWoofBaofBarkWoofBarkWoofBark"
