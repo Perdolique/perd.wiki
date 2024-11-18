@@ -8,9 +8,8 @@
   * [H3 built-in sessions](https://h3.unjs.io/examples/handle-session)
   * User/Admin separation
   * Anonymous users
-* Misc
-  * [Drizzle ORM](https://orm.drizzle.team/)
-  * [Valibot](https://github.com/fabian-hiller/valibot) (type-safe schema validation)
+* [Drizzle ORM](https://orm.drizzle.team/)
+* [Valibot](https://github.com/fabian-hiller/valibot) (type-safe schema validation)
 
 ### CSS
 
