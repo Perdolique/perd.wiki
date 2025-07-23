@@ -4,7 +4,7 @@
 2. `docker compose up -d`
 4. `echo "DATABASE_URL=postgresql://perd:perd@db.localtest.me:5432/perd"" >> .env`
 5. `echo "LOCAL_DATABASE=true" >> .env` 
-6. `npm run db:migrate`
+6. `npm run db:migrate:local`
 
 # Preview changes locally
 
