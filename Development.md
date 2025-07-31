@@ -8,7 +8,9 @@
 
 # Preview changes locally
 
-~To build a project locally and run it in preview mode before deployment (close to the product environment) you need to create [`.dev.vars`](https://developers.cloudflare.com/workers/configuration/environment-variables/#add-environment-variables-via-wrangler) file with the following content:~ Do not need since [`wrangler@4.27.0`](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.27.0) release. Having `.env` file should be enough.
+~To build a project locally and run it in preview mode before deployment (close to the product environment) you need to create [`.dev.vars`](https://developers.cloudflare.com/workers/configuration/environment-variables/#add-environment-variables-via-wrangler) file with the following content:~
+
+Do not need since [`wrangler@4.27.0`](https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.27.0) release. Having `.env` file should be enough.
 
 ```env
 DATABASE_URL=postgresql://perd:perd@db.localtest.me:5432/perd
