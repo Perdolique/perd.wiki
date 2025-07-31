@@ -16,5 +16,4 @@ LOCAL_DATABASE=true
 OAUTH_TWITCH_CLIENT_ID = "woofBark14"
 OAUTH_TWITCH_CLIENT_SECRET = "pooqueSrenque88"
 SESSION_SECRET = "WoofBarkWoofBarkWoofBarkWoofBaofBarkWoofBarkWoofBark"
-WRANGLER_DEV = "true"
 ```
